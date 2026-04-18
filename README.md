@@ -16,7 +16,7 @@ I've also added the ability to control a user's authorized_keys file without usi
 This role is not currently on Ansible Galaxy. I'm not sure if it every will be. Instead, I recommend using a Git submodule to add this to your playbook:
 
 ```none
-git submodule add https://github.com/BCurrell/ansible-role-user_group.git roles/user_group
+git submodule add https://github.com/BCurrell/ansible-role-user-group.git roles/user_group
 ```
 
 To pull in new changes:
